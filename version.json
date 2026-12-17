@@ -1,0 +1,6 @@
+
+{
+  "version": "1.0.1",
+  "firmware_url": "https://github.com/USERNAME/ESP32-OTA/releases/download/v1.0.1/firmware.bin",
+  "description": "修正 WiFi 連線及改善 OTA 更新"
+}
