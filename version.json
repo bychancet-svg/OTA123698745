@@ -1,6 +1,6 @@
 
 {
-  "version": "1.0.1",
-  "firmware_url": "https://bychancet-svg.github.io/OTA123698745/firmware.bin",
+  "version": "0.0.6",
+  "firmware_url": "https://bychancet-svg.github.io/OTA123698745/A006.bin",
   "description": "修正 WiFi 連線及改善 OTA 更新"
 }
